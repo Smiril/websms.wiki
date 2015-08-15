@@ -8,6 +8,6 @@ Unzip it and make Install to your System by:
 
         make && sudo make install
 
-Don't want thy SDK in your System After Building type:
+Don't want the SDK in your System After Building type:
 
         make uninstall
