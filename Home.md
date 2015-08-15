@@ -5,4 +5,4 @@ Actual here you can find two Clients for websms.at/websms.com SMS Gateway.
 
 [websms](websms) A GUI Client with GTK+ 2.0 for Desktop usage.
 
-websms-console A Console frontend for Linux Bash.
+[websms-console](websms-console) A Console frontend for Linux Bash.
