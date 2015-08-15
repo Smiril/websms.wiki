@@ -10,4 +10,4 @@ Unzip it and make Install to your System by:
 
 Don't want the SDK in your System After Building type:
 
-        make uninstall
+        sudo make uninstall
