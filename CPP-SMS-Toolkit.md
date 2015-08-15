@@ -11,3 +11,19 @@ Unzip it and make Install to your System by:
 Don't want the SDK in your System After Building type:
 
         sudo make uninstall
+
+
+
+**ADD Flash SMS Support**
+
+      vi SDK/src/requests.cc
+
+      edit line 72:55 from "0" to "1"
+     
+      edit line 163:55 from "0" to "1"
+
+     Close vi and safe
+
+     run "sh update-sdk.sh"
+
+     run "sudo make" at the end.
