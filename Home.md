@@ -2,7 +2,8 @@ Welcome to the websms wiki!
 
 
 Actual here you can find two Clients for websms.at/websms.com SMS Gateway.
-They have a SDK [C++-SMS-Toolkit](CPP SMS Toolkit)
+
+They have a SDK the [C++-SMS-Toolkit](CPP SMS Toolkit) .
 
 [websms](websms) A GUI Client with GTK+ 2.0 for Desktop usage.
 
