@@ -1,6 +1,6 @@
 A Command line frontend for sending SMS ...
 
-On input "Number:" you con put any number you want with a comma for more than one reciver.
+On input "Number:" you con put any number you want with a comma for more than one number.
 
 eg.: 446769874563,436769874563
 
