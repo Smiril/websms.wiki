@@ -16,7 +16,7 @@ Send as Flash SMS? (y/n) Default n : y
 
 Send as Priority SMS? (y/n) Default n : y
 
-Outgoing SMS ... 436769287922
+Outgoing SMS ... 436761234567
 
 Sending as Flash SMS with High Priority!
 
