@@ -6,7 +6,7 @@ Number: 436761234567
 
 Number: 436761234567
 
-Message: test
+Message: Need more SMS!
 
 Username: user@websms.org
 
@@ -22,7 +22,7 @@ Sending as Flash SMS with High Priority!
 
 
                         -=[ ERROR ]=-
-                Message: test 
+                Message: Need more SMS!
                 To Number: 436761234567
                  -=[ message limit is reached]=- 
 
