@@ -1,5 +1,6 @@
 Welcome to the websms wiki!
 
+**[Sponsor Wanted!](Sponsor Wanted!)**
 
 Actual here you can find two Clients for websms.at/websms.com SMS Gateway.
 
