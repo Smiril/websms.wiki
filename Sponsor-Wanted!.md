@@ -27,11 +27,3 @@ Sending as Flash SMS with High Priority!
                  -=[ message limit is reached]=- 
 
 Send again SMS? (y/n) Default n : 
-
-.------..------..------..------..------..------.
-
-|S.--. ||M.--. ||I.--. ||R.--. ||I.--. ||L.--. |
-
-| '--'W|| '--'E|| '--'B|| '--'S|| '--'M|| '--'S|
-
-`------'`------'`------'`------'`------'`------'
