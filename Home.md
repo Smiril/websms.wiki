@@ -1,7 +1,5 @@
 Welcome to the websms wiki!
 
-**[Sponsor Wanted!](Sponsor Wanted!)**
-
 Actual here you can find two Clients for websms.at/websms.com SMS Gateway.
 
 They have a SDK the [C++-SMS-Toolkit](CPP SMS Toolkit) take a look in it.
